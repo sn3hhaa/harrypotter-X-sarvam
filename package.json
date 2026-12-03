@@ -1,0 +1,16 @@
+{
+  "name": "wrong-house",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 60-second retro cel-animated Christmas cartoon made with Seedance 2.5 on GMI Cloud.",
+  "scripts": {
+    "refs": "bash scripts/make_refs.sh",
+    "upload": "node scripts/upload_refs.js",
+    "build": "node scripts/build.js",
+    "generate": "node scripts/generate.js",
+    "join": "bash scripts/join.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,23 @@
+# Local Claude Code settings (machine-specific, never commit)
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated, per-run files (individual parts, job records, logs) — stay local
+output/
+payloads/
+*.log
+
+# Upload links to the reference images (point at the GMI account's storage)
+references/cutouts/urls.json
+
+# Third-party drawing-style reference frame — not ours to redistribute
+references/cutouts/style_ref.png
+references/Screenshot*.png
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db

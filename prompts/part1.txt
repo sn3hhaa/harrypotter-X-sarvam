@@ -1,0 +1,77 @@
+5 shots. Total 15 seconds — shot 1 runs 0.0–3.0s, shot 2 runs 3.0–6.0s, shot 3 runs 6.0–9.0s, shot 4 runs 9.0–12.0s, shot 5 runs 12.0–15.0s. Hard cuts between them, no transitions, no dissolves. All shots real-time, no slow motion, no speed ramping anywhere.
+
+CONTINUITY: this is the opening clip of the film. It ends with the two burglars walking up the snowy front path toward the house; the next clip continues from inside the house as they approach.
+
+Style: a 1970s–80s Japanese TV cartoon exactly matching the drawing style of @image5 — wobbly hand-inked black outlines, flat cel colours with at most one flat shadow tone, round rosy cheek circles, simple faces with small eyes, and rich hand-painted watercolour and gouache backgrounds with dry-brush texture in the snow, the bare trees, the brick and the Christmas decorations; a faint film grain. Cartoon timing: snappy anticipation, squash and stretch, exaggerated poses. NOT 3D, NOT CGI, NOT modern clean anime, NOT photoreal.
+
+Operating style: a cinematic, sneaky cartoon arrival — a low sweeping shot as the car rolls down the decorated street, tracking alongside as it parks, close on each burglar as he climbs out of his own door, travelling behind them as they trudge across the snow, and close on their faces as they walk up the path.
+
+BACKGROUNDS — CRITICAL: every shot has a full, detailed painted background — never a plain empty sky, never a blank wall of colour. The street is a cosy, snowy Christmas suburb at dusk: two-storey houses on both sides with strings of coloured Christmas lights along their roofs, wreaths on doors, glowing yellow windows, snow-laden pine trees and bare trees, old-fashioned street lamps glowing warm, snowbanks along the kerbs, and snow-covered lawns. Whenever the car is parked, the McCallister house (@image4) fills the background directly behind it. Backgrounds stay consistent from shot to shot — the same street, the same house.
+
+Texture: flat cel paint with visible ink lines, watercolour washes and dry-brush strokes in the backgrounds, light grain; no gradients, no 3D shading, no glossy reflections on the car.
+
+Technical: 24fps cartoon animation, smooth and snappy, painted backgrounds stable frame to frame. No flicker, no warping, no morphing, no line boil on their faces, no frame interpolation artefacts.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind anywhere in frame at any point. No captions, no subtitles, no titles, no title cards, no credits, no watermarks, no logos, no timecode, no UI overlays. No number plate on the car — the plate area is a plain blank cream rectangle. No house numbers, no street signs, no mailbox lettering, nothing written anywhere in the world.
+
+STYLE REFERENCE ONLY — CRITICAL: @image5 is used ONLY for its drawing style. The girl, her motorbike, the desert, the highway and every object in @image5 NEVER appear in this video.
+
+THE LOOK — CRITICAL: every shot, including the close shots, keeps the hand-drawn TV-cartoon look: wobbly ink outlines, flat colours, rosy cheek circles, watercolour backgrounds. Exaggeration is drawn in the same style — a flat puff of exhaust, falling snowflakes, cartoon breath-steam puffs. No shot turns 3D, realistic or glossy.
+
+THE CAST AND THE CAR — CRITICAL: exactly two people are ever seen, each appearing ONCE per shot, never duplicated: Harry (@image1) and Marv (@image2). Nobody else — no boy, no girl, no neighbours, no animals. Exactly one vehicle: the green four-door sedan (@image3). Harry drives, sitting in the FRONT LEFT driver's seat behind the steering wheel; Marv sits in the FRONT RIGHT passenger seat. The back seat is empty.
+
+THE DOORS — CRITICAL: the car has four doors. Only the two FRONT doors ever open. Harry gets out ONLY through the FRONT LEFT driver's door — the door directly beside the steering wheel — and that is the only door on his side that opens. Marv gets out ONLY through the FRONT RIGHT passenger door — the door directly beside his seat — and that is the only door on his side that opens. The two REAR doors stay shut for the entire clip. Each man shuts his own front door behind him.
+
+THE CAMERA — CRITICAL: each shot is one continuous move written in ACTION TIMING; the camera keeps moving, never locked off, never a plain zoom. It never pulls back to reveal; every move travels forward, alongside, behind, or around the subject at a constant distance.
+
+ASSETS:
+
+@image1 = Harry. A short, fat, round burglar, about two-thirds of Marv's height: a black knit beanie pulled low, tufts of black hair sticking out at the sides, thick angry eyebrows, a big round red bulb nose, a heavy jaw; a long dark charcoal-grey overcoat, a brown knitted scarf, dark gloves, grey trousers, dark boots. THIS SCENE: drives the car, climbs out of the front driver's door suspicious and businesslike, mutters, trudges through the snow, and smirks. 100% match to @image1.
+
+@image2 = Marv. A tall, thin, lanky burglar: messy curly brown hair, a long pointed nose, rosy cheeks, a goofy toothy grin; a brown coat with a thick cream shearling collar and patch pockets, a dark green sweater, grey trousers with knee patches, dark boots. THIS SCENE: rides in the front passenger seat, unfolds out of the front passenger door, stretches, calls out, trudges through the snow beside Harry, and grins. 100% match to @image2.
+
+@image3 = the green sedan. A rounded olive-green 1950s four-door sedan with round yellow headlights, a chrome grille, heavy chrome bumpers and flat grey windows. 100% match to @image3.
+
+@image4 = the McCallister house. A large red-brick Georgian house with dark green shutters, warm yellow glowing windows, a white columned portico, a red front door with a green Christmas wreath, a snow-covered roof with two chimneys, snowy hedges, a big bare tree on the left, and a snow-covered front lawn with a straight shovelled path from the pavement to the front door. 100% match to @image4.
+
+GEOMETRY MAP: a quiet snowy suburban street at dusk, lined with Christmas-decorated houses. The car drives along the street and parks at the kerb directly in front of the McCallister house, with its RIGHT side (passenger side) next to the kerb and the house, and its LEFT side (driver side) facing the road. Harry gets out on the road side through the front left door, walks round the front of the car onto the pavement; Marv gets out on the kerb side through the front right door. From the pavement, deep snow covers the front lawn up to the house, with the shovelled path in the middle leading to the front door.
+
+FIRST FRAME: open already in motion — the green sedan rolling toward the camera down the decorated snowy street, headlights glowing, Harry visible at the wheel on the left and Marv beside him on the right through the windscreen, Christmas lights twinkling on the houses either side. No empty establishing hold.
+
+LENS LOCK SHOT 1 = 63° (32mm) low, racing backwards ahead of the car at bumper height. LENS LOCK SHOT 2 = 47° (50mm) side-on at door height on the road side. LENS LOCK SHOT 3 = 47° (50mm) side-on on the kerb side at chest height. LENS LOCK SHOT 4 = 63° (32mm) travelling behind the two burglars at their shoulder height. LENS LOCK SHOT 5 = 47° (50mm) close two-shot, travelling backwards ahead of them at face height. No focal drift mid-shot.
+
+LIGHT: soft blue winter dusk; warm yellow light glowing from house windows and street lamps; small coloured dots of Christmas lights along the rooftops; the car's yellow headlights; flat, simple shadow shapes on the snow.
+
+COLOUR: ~45% cool blue and white from the dusk sky and the snow; ~35% red-brick, dark green, warm yellow and the little red, green and gold Christmas lights from the houses; ~20% olive green, charcoal grey, brown and cream from the car and the two burglars.
+
+ATMOSPHERE: crisp winter air with slow, large falling snowflakes; drawn cartoon breath-steam puffs from the two men. No fog, no haze.
+
+ACTION TIMING:
+
+0.0–3.0s (SHOT 1): the green sedan rolls toward the camera down the snowy street lined with decorated houses, round yellow headlights glowing, a flat puff of exhaust behind it, snow spraying from its tyres; through the windscreen Harry grips the wheel on the left with a suspicious scowl and Marv peers out at the houses from the right. Camera low at bumper height, racing backwards ahead of the car and sweeping slightly sideways so the decorated houses slide past.
+
+3.0s HARD CUT
+
+3.0–6.0s (SHOT 2): side-on on the road side, the McCallister house filling the background behind the car: the car pulls up at the kerb and stops, bouncing once on its springs; the FRONT LEFT driver's door beside the steering wheel swings open and Harry squeezes out of it, boots crunching into the snow, glances left and right, and shuts that same front door with a firm push; the rear door stays shut; Harry keeps his mouth shut, scowling, and does not speak. Camera tracking alongside the car as it stops, then gliding toward Harry at door height.
+
+6.0s HARD CUT
+
+6.0–9.0s (SHOT 3): side-on on the kerb side, the McCallister house behind: the FRONT RIGHT passenger door beside Marv's seat opens and Marv unfolds out of it, long legs first onto the snowy pavement, rises to his full height, shuts that same front door, stretches his arms up and grins; the rear door stays shut; from 7.5s to 8.8s Marv shouts excitedly over the car roof, lip-synced, in a goofy high voice: "Christmas came early!" — then returns to a grin. Camera gliding around Marv at chest height from his side to his front three-quarter.
+
+9.0s HARD CUT
+
+9.0–12.0s (SHOT 4): behind the two of them as they walk away from the parked car across the snow-covered front lawn toward the glowing McCallister house: short fat Harry on the left and tall thin Marv on the right trudge forward side by side, their boots sinking into the deep snow with each step and leaving a clear trail of footprints behind them, little puffs of snow kicked up, breath-steam rising; the house grows larger ahead, its front door closed. Camera travelling forward behind them at their shoulder height, keeping the same distance.
+
+12.0s HARD CUT
+
+12.0–15.0s (SHOT 5): close two-shot at face height as they walk up the shovelled front path, snowy lawn and decorated house behind them: Harry turns his head to Marv and from 12.2s to 13.4s says, lip-synced, in a low gruff sneaky voice: "In and out." — a smirk on his face — while Marv listens with mouth closed; then from 13.6s to 14.5s Marv answers, lip-synced, in a goofy high voice: "Easy!" — while Harry's mouth stays closed in a smirk; they keep walking forward the whole time. Camera travelling backwards ahead of them at face height, keeping them the same size, still moving at the last frame.
+
+PHYSICS: cartoon weight with real direction — the car bouncing once on its springs as it stops; the front doors swinging open and shutting with a small bounce; boots sinking ankle-deep into the snow and lifting out with little sprays of snow; a clear line of footprints left behind; Harry's coat and scarf swaying as he waddles; Marv's coat flaring as he stretches and his long legs taking big high steps through the snow. Contact shadows under the wheels and boots. Nothing floats, nothing slides.
+
+ACTING: natural blinking; Harry suspicious and businesslike — narrowed eyes, heavy scowl, then a sly smirk; Marv goofy and overconfident — wide eyes, toothy grin, a loose-limbed stretch, bouncy high steps in the snow. They never look into the lens.
+
+DIALOGUE — CRITICAL: spoken English, lip-synced exactly to the mouths, only these three lines and nothing else: Marv at 7.5–8.8s: "Christmas came early!"; Harry at 12.2–13.4s: "In and out."; Marv at 13.6–14.5s: "Easy!". Only one person speaks at a time; the listener's mouth stays closed. Outside these lines every mouth is closed or holding a grin or smirk. VOICES: Harry — a low, gruff, gravelly, suspicious grown man's voice, a sneaky half-whisper. Marv — a goofy, higher-pitched, excited, slightly dim grown man's voice, loud and happy. Natural, expressive cartoon acting in the voices.
+
+AUDIO: generate synchronized sound for the picture: the three dialogue lines above, plus sound effects that match the action exactly — the car engine rumbling as it rolls up, tyres crunching on snow, a squeak of brakes as it stops, the driver's door clunking open and slamming shut, the passenger door opening and slamming shut, boots crunching through deep snow with every step, and a soft winter wind throughout. NO music, NO score, NO singing, NO humming, NO extra voices, NO narrator, NO crowd — only the dialogue and these sound effects.
+
+LOCKS: the sequence runs in order — the car arrives down the decorated street, Harry gets out of the FRONT LEFT driver's door and shuts it, Marv gets out of the FRONT RIGHT passenger door and shuts it, both trudge across the snowy lawn leaving footprints, they talk as they walk up the path. The rear doors never open. Exactly one Harry and one Marv in every shot, identical to @image1 and @image2: Harry short and fat in the black beanie and charcoal coat, Marv tall and thin with curly hair and the shearling coat; never swapped, never duplicated. One green sedan only, identical to @image3. The house identical to @image4 with its front door closed. Every background fully painted and Christmas-decorated, never an empty sky. Nothing from @image5 except its drawing style. Mouths move only for the three DIALOGUE lines. The cartoon look holds as locked in THE LOOK — no 3D shading, no face drift, no extra fingers, no melting details, no frozen posing, no frame interpolation, no dropped frames.

@@ -1,0 +1,77 @@
+5 shots. Total 15 seconds — shot 1 runs 0.0–3.0s, shot 2 runs 3.0–6.0s, shot 3 runs 6.0–9.0s, shot 4 runs 9.0–12.0s, shot 5 runs 12.0–15.0s. Hard cuts between them, no transitions, no dissolves. All shots real-time, no slow motion, no speed ramping anywhere.
+
+CONTINUITY: this clip follows directly after a clip that ended with the handle of the closed red front door starting to turn, seen from the top of the stairs. This clip begins at that same front door, from inside the hallway, as it swings open. It ends with one burglar flat on his back on the floor and the other standing over him.
+
+Style: a 1970s–80s Japanese TV cartoon exactly matching the drawing style of @image5 — wobbly hand-inked black outlines, flat cel colours with at most one flat shadow tone, round rosy cheek circles, simple faces with small eyes, and hand-painted watercolour and gouache backgrounds with dry-brush texture in the wallpaper, the wood floor and the carpet; a faint film grain. Cartoon timing: snappy anticipation, big squash and stretch, exaggerated poses. NOT 3D, NOT CGI, NOT modern clean anime, NOT photoreal.
+
+Operating style: a sneaky entrance that turns into slapstick — facing the door as it creaks open, alongside the confident tall burglar, down on the floor for the fateful step, wide for the fall, and close on the short burglar's exasperation.
+
+BACKGROUNDS — CRITICAL: every shot has a full, detailed painted background taken from the hallway reference (@image3) — never a plain empty wall of colour, never a blank backdrop: cream walls with framed pictures, the red-carpet staircase with white railings and a dark wooden handrail wrapped in a green Christmas garland with red bows, the polished wooden floor, the side table with its lamp and plant, the archway, and the red front door. While the front door is open, the view through it shows the snowy front lawn at dusk with two trails of footprints, the green sedan parked at the kerb, and houses with Christmas lights across the street. The hallway and its layout stay exactly the same from shot to shot.
+
+Texture: flat cel paint with visible ink lines, watercolour washes and dry-brush strokes in the backgrounds, light grain; no gradients, no 3D shading, no glossy reflections on the floor.
+
+Technical: 24fps cartoon animation, smooth and snappy, painted backgrounds stable frame to frame. No flicker, no warping, no morphing, no line boil on their faces, no frame interpolation artefacts.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind anywhere in frame at any point. No captions, no subtitles, no titles, no credits, no watermarks, no logos, no timecode, no UI overlays. Nothing written anywhere in the world.
+
+STYLE REFERENCE ONLY — CRITICAL: @image5 is used ONLY for its drawing style. The girl, her motorbike, the green car, the desert, the highway and every object in @image5 NEVER appear in this video.
+
+THE LOOK — CRITICAL: every shot, including the close shots, keeps the hand-drawn TV-cartoon look: wobbly ink outlines, flat colours, rosy cheek circles, watercolour backgrounds. Exaggeration is drawn in the same style — a few drawn speed lines, a flat impact star, small circling cartoon stars, a single sweat drop. No shot turns 3D, realistic or glossy. No blood, no injury.
+
+THE CAST — CRITICAL: exactly two people are seen in this clip, each appearing ONCE per shot, never duplicated: Harry (@image1) and Marv (@image2). The boy is hiding and is NOT seen in this clip. No other people, no animals. The only props are from @image4: the TWO small red toy cars lying side by side on the floor just inside the door, and the silver paint can HANGING in mid-air from a rope tied to the top banister post, dangling over the top of the stairs, untouched. Nobody touches or notices the paint can in this clip — it never moves. No other traps.
+
+THE CAMERA — CRITICAL: each shot is one continuous move written in ACTION TIMING; the camera keeps moving, never locked off, never a plain zoom. It never pulls back to reveal; every move travels forward, alongside, or around the subject at a constant distance.
+
+ASSETS:
+
+@image1 = Harry. A short, fat, round burglar, about two-thirds of Marv's height: a black knit beanie pulled low, tufts of black hair sticking out at the sides, thick angry eyebrows, a big round red bulb nose, a heavy jaw; a long dark charcoal-grey overcoat, a brown knitted scarf, dark gloves, grey trousers, dark boots. THIS SCENE: creeps in cautiously, then glares down at Marv in exasperation. 100% match to @image1.
+
+@image2 = Marv. A tall, thin, lanky burglar: messy curly brown hair, a long pointed nose, rosy cheeks, a goofy toothy grin; a brown coat with a thick cream shearling collar and patch pockets, a dark green sweater, grey trousers with knee patches, dark boots. THIS SCENE: strides in overconfident, steps on a toy car, flies up and lands flat on his back, dazed. 100% match to @image2.
+
+@image3 = the front hallway. Cream walls with framed pictures, a staircase with a red carpet runner and white railings with a dark wooden handrail, a polished wooden floor, a small side table with a lamp and a plant, an archway to the back of the house, and the red front door. 100% match to @image3.
+
+@image4 = the trap props. Two small shiny red toy cars with black wheels, lying side by side on the floor just inside the front door; a silver paint can full of white paint hanging in mid-air from a tan rope knotted to the top banister post. 100% match to @image4.
+
+GEOMETRY MAP: exactly the same hallway as the previous clip. The red front door is on the left; the staircase rises on the right; the polished floor runs between them. The two red toy cars lie side by side on the floor about one step inside the front door. At the top of the staircase the paint can hangs from its rope tied to the top banister post, and stays there untouched. Outside the door: snowy dusk.
+
+FIRST FRAME: open already in motion — inside the hallway facing the closed red front door, the brass handle turning and the door beginning to swing inward. No empty establishing hold.
+
+LENS LOCK SHOT 1 = 47° (50mm) facing the door at chest height. LENS LOCK SHOT 2 = 63° (32mm) alongside Marv at his chest height. LENS LOCK SHOT 3 = 84° (24mm) low on the floor at toy-car height. LENS LOCK SHOT 4 = 63° (32mm) wide side-on at waist height. LENS LOCK SHOT 5 = 47° (50mm) close at Harry's face height. No focal drift mid-shot.
+
+LIGHT: warm yellow lamplight inside the hallway; cool blue dusk light and a few snowflakes spilling in through the open door; flat, simple shadow shapes.
+
+COLOUR: ~45% warm cream, red and wood brown from the walls, carpet and floor; ~30% charcoal grey, brown and cream from the two burglars; ~25% cool blue from the doorway and bright red from the toy cars.
+
+ATMOSPHERE: still indoor air; a puff of cold air and a few snowflakes blowing in through the open door. No fog, no haze.
+
+ACTION TIMING:
+
+0.0–3.0s (SHOT 1): the red front door creaks open inward; short, fat Harry creeps up to the doorway, crouching, and peeks into the hallway, glancing left and right suspiciously; from 1.5s to 2.7s Harry whispers over his shoulder to the man behind him, lip-synced, in a low gruff sneaky whisper: "Coast is clear." Camera pushing slowly forward toward the doorway at chest height.
+
+3.0s HARD CUT
+
+3.0–6.0s (SHOT 2): tall, thin Marv walks into the hallway FIRST, past Harry, FACING THE CAMERA, chest out, swinging his arms, grinning; from 4.0s to 5.0s Marv says, lip-synced, in a loud, goofy, overconfident voice: "Relax, it's empty!"; he does not look down at the floor. Behind Marv, in the background, Harry steps in after him and shuts the red front door behind them both — Harry is seen from behind as he pushes the door closed, then he turns round into the hallway; both men are now inside and the door stays shut for the rest of the clip. Camera travelling backwards ahead of Marv at his chest height, keeping him the same size.
+
+6.0s HARD CUT
+
+6.0–9.0s (SHOT 3): low on the polished floor at toy-car height: Marv strides confidently forward and his big boot comes down squarely on one of the two small red toy cars; the car shoots forward under his boot, and his foot slips out from under him. Camera gliding along the floor toward the boot.
+
+9.0s HARD CUT
+
+9.0–12.0s (SHOT 4): wide side-on view of the hallway with the staircase behind: Marv's legs fly up, his whole body stretches horizontal in mid-air with arms flailing, he hangs there for a beat, then drops and lands flat on his back on the floor with a big flat impact star; the two toy cars skitter away; Harry jumps back with a startled hop. At the top of the staircase in the background, the silver paint can hangs from its rope on the staircase side, completely still — nobody touches it. Camera tracking sideways at waist height.
+
+12.0s HARD CUT
+
+12.0–15.0s (SHOT 5): close on Harry standing over Marv, looking down, eyebrows furious, a single sweat drop on his temple; from 12.5s to 14.0s Harry scolds Marv, lip-synced, in a furious, exasperated gruff voice: "Watch your feet, genius!"; in the lower part of the frame Marv lies flat on his back on the floor, seen side-on with his whole face clearly drawn — curly hair, long nose, crossed dazed eyes, mouth closed — small cartoon stars circling his head. Camera gliding around Harry at face height, still moving at the last frame.
+
+HANDS AND PROPS: every hand has five fingers. Exactly TWO small red toy cars lie side by side on the floor just inside the front door at the start; Marv steps on one of them, and the two then skitter across the floor and stay where they stop. Never more than two toy cars anywhere. The paint can keeps hanging from its rope at the top of the stairs, untouched, the whole clip. No other objects appear anywhere — no bags, no tools, no torches.
+
+PHYSICS: cartoon weight with real direction — the door swinging on its hinges and shutting; Marv's coat flaring as he flies up; a squash on landing and a small bounce; the toy cars skittering across the floor and rolling to a stop; Harry's coat swaying as he jumps back. Contact shadows under every foot and toy car. Nothing floats, nothing slides on its own.
+
+ACTING: natural blinking; Harry suspicious and cautious, then startled, then furious and exasperated; Marv overconfident and goofy, then wide-eyed shock in mid-air, then dazed with crossed eyes on the floor. They never look into the lens.
+
+DIALOGUE — CRITICAL: spoken English, lip-synced exactly to the mouths, only these three lines and nothing else: Harry at 1.5–2.7s (whispered): "Coast is clear."; Marv at 4.0–5.0s: "Relax, it's empty!"; Harry at 12.5–14.0s: "Watch your feet, genius!". Only one person speaks at a time; the other's mouth stays closed. Marv may let out one short wordless yelp as he flies through the air at 9.0–10.0s. VOICES: Harry — a low, gruff, gravelly grown man's voice: a sneaky whisper at first, then furious and exasperated. Marv — a goofy, higher-pitched, loud, overconfident grown man's voice. Natural, expressive cartoon acting in the voices.
+
+AUDIO: generate synchronized sound for the picture: the dialogue above, plus sound effects that match the action exactly — the front door handle clicking and the door creaking slowly open, a gust of winter wind from outside, Harry's cautious creaking steps on the wooden floor, Marv's heavy confident boot steps, the front door shutting with a thump, the toy car squeaking and skidding out under Marv's boot, a cartoon slip-and-whoosh as he flies up, a big comic THUD as he lands flat on his back, the two toy cars rattling and rolling away across the floor, Harry's startled hop, and little cartoon dizzy tweets over Marv's head at the end; a quiet indoor room tone. NO music, NO score, NO singing, NO humming, NO extra voices, NO narrator — only the dialogue and these sound effects.
+
+LOCKS: the sequence runs in order — the door opens and Harry creeps up and peeks in, Marv walks in first facing the camera while Harry comes in behind him and shuts the door, Marv strides forward and steps on a toy car, slips, flies up and lands flat on his back, the toy cars skitter away, Harry jumps back, then Harry scolds him furiously. Exactly one Harry and one Marv in every shot, identical to @image1 and @image2: Harry short and fat in the black beanie and charcoal coat, Marv tall and thin with curly hair and the shearling coat; never swapped, never duplicated. The boy is not seen. Both burglars come IN from outside through the front door and stay inside; nobody ever goes back out. The front door is shut from shot 2 onward. The hallway identical to @image3. Every background fully painted, never a blank backdrop. Only the red toy cars of @image4 as props. Nothing from @image5 except its drawing style. Mouths move only for the three DIALOGUE lines. The cartoon look holds as locked in THE LOOK — no 3D shading, no face drift, no extra fingers, no melting details, no frozen posing, no frame interpolation, no dropped frames.

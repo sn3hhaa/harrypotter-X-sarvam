@@ -1,0 +1,81 @@
+5 shots. Total 15 seconds — shot 1 runs 0.0–3.0s, shot 2 runs 3.0–6.0s, shot 3 runs 6.0–9.0s, shot 4 runs 9.0–12.0s, shot 5 runs 12.0–15.0s. Hard cuts between them, no transitions, no dissolves. All shots real-time, no slow motion, no speed ramping anywhere.
+
+CONTINUITY: this clip follows directly after a clip that ended in the front hallway with the tall burglar flat on his back on the floor among two scattered red toy cars and the short burglar standing over him scolding, while a silver paint can full of white paint hung from a rope tied to the top banister post at the top of the stairs. This clip begins in that same moment and place. It is the final clip of the film and ends on a held final image.
+
+Style: a 1970s–80s Japanese TV cartoon exactly matching the drawing style of @image6 — wobbly hand-inked black outlines, flat cel colours with at most one flat shadow tone, round rosy cheek circles, simple faces with small eyes, and hand-painted watercolour and gouache backgrounds with dry-brush texture in the wallpaper, the wood floor and the carpet; a faint film grain. Cartoon timing: snappy anticipation, big squash and stretch, exaggerated poses. NOT 3D, NOT CGI, NOT modern clean anime, NOT photoreal.
+
+Operating style: slapstick payoff and a triumphant finish — wide as the furious burglar stomps up the stairs, low on the stairs looking up as the paint can swings down, at the foot of the stairs for the tumble into a heap, low from the foot of the stairs looking up at the boy, and a slow push in to his final grin.
+
+BACKGROUNDS — CRITICAL: every shot has a full, detailed painted background taken from the hallway reference (@image4) — never a plain empty wall of colour, never a blank backdrop: cream walls with framed pictures, the red-carpet staircase with white railings and a dark wooden handrail wrapped in a green Christmas garland with red bows, the polished wooden floor, the side table with its lamp and plant, the archway, and the closed front door. The landing at the top of the stairs shows the white railings, the garland and a framed picture on the cream wall. The hallway and its layout stay exactly the same from shot to shot. The front door stays closed for the whole clip.
+
+Texture: flat cel paint with visible ink lines, watercolour washes and dry-brush strokes in the backgrounds, light grain; no gradients, no 3D shading, no glossy reflections on the floor.
+
+Technical: 24fps cartoon animation, smooth and snappy, painted backgrounds stable frame to frame. No flicker, no warping, no morphing, no line boil on their faces, no frame interpolation artefacts.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind anywhere in frame at any point. No captions, no subtitles, no titles, no title cards, no credits, no "The End", no watermarks, no logos, no timecode, no UI overlays. No lettering on the paint can. Nothing written anywhere in the world.
+
+STYLE REFERENCE ONLY — CRITICAL: @image6 is used ONLY for its drawing style. The girl, her motorbike, the green car, the desert, the highway and every object in @image6 NEVER appear in this video.
+
+THE LOOK — CRITICAL: every shot, including the close shots, keeps the hand-drawn TV-cartoon look: wobbly ink outlines, flat colours, rosy cheek circles, watercolour backgrounds. The white paint is drawn as flat, bright white cartoon paint with simple drips — not glossy, not realistic. Exaggeration is drawn in the same style — a big flat splash shape, a flat impact star, small circling dizzy stars, a single sparkle. No shot turns 3D, realistic or glossy. No blood, no injury.
+
+KEVIN'S FACE — CRITICAL: Kevin's skin is ALWAYS the same light peach as in @image1, in every shot including the final close-up. His face is evenly and brightly lit from the front by warm lamplight. No backlight, no glow behind him, no rim light, no shadow across his face, no darkening, no tan or brown skin.
+
+THE CAST — CRITICAL: exactly three people in this clip, each appearing at most ONCE per shot, never duplicated: Kevin (@image1), Harry (@image2) and Marv (@image3). Kevin is ONLY ever at the top of the staircase, and he is NOT in shots 1, 2 and 3 — he first appears in shot 4. Marv stays on the hallway floor at the foot of the stairs the whole clip. Harry goes a few steps up the stairs in shots 1–2, then tumbles back down to the floor. No other people, no animals.
+
+THE PROPS — CRITICAL: only the props from @image5: TWO small red toy cars lying scattered on the hallway floor (never more than two), and ONE silver paint can full of white paint hanging from a tan rope knotted to the top banister post. Nothing else — no bags, no tools, no torches, no extra toy cars, no second can.
+
+THE CAMERA — CRITICAL: each shot is one continuous move written in ACTION TIMING; the camera keeps moving, never locked off, never a plain zoom, except the very end of shot 5, which settles into a held final image. It never pulls back to reveal; every move travels forward, alongside, or around the subject at a constant distance.
+
+ASSETS:
+
+@image1 = Kevin. A small boy of about eight: spiky messy golden-yellow hair, a round face with light peach skin, small dot eyes, big round red cheek circles, a small mouth; a red crew-neck sweater with a ribbed hem and a white shirt collar showing at the neck, khaki trousers rolled at the ankles, white sneakers with red details. No backpack, no hat. THIS SCENE: stands triumphant at the top of the stairs beside the empty swinging paint can, arms crossed, says something cheeky, and grins. 100% match to @image1.
+
+@image2 = Harry. A short, fat, round burglar, about two-thirds of Marv's height: a black knit beanie pulled low, tufts of black hair sticking out at the sides, thick angry eyebrows, a big round red bulb nose; a long dark charcoal-grey overcoat, a brown knitted scarf, dark gloves, grey trousers, dark boots. THIS SCENE: furious, stomps up the stairs, gets splashed with white paint all over his beanie, face and coat, tumbles back down onto Marv, grumbles, then looks up defeated. 100% match to @image2.
+
+@image3 = Marv. A tall, thin, lanky burglar: messy curly brown hair, a long pointed nose, rosy cheeks; a brown coat with a thick cream shearling collar and patch pockets, a dark green sweater, grey trousers with knee patches, dark boots. THIS SCENE: lies dazed on the floor, gets landed on by Harry, groans, then looks up confused. 100% match to @image3.
+
+@image4 = the front hallway. Cream walls with framed pictures, a staircase with a red carpet runner and white railings with a dark wooden handrail, a polished wooden floor, a small side table with a lamp and a plant, an archway to the back of the house, and the front door. 100% match to @image4.
+
+@image5 = the props. Small shiny red toy cars with black wheels; a silver paint can with a wire handle, full of white paint with white drips down its side; a tan rope. 100% match to @image5.
+
+GEOMETRY MAP: exactly the same hallway as the previous clip. The front door, closed, is on the left; the staircase rises on the right up to a landing at the top; Marv lies on the floor near the foot of the stairs with the two toy cars scattered near him. At the top of the stairs the paint can hangs from its rope, tied to the top banister post, just over the top step. Kevin appears only on the landing at the top of the stairs, beside the banister post, looking down.
+
+FIRST FRAME: open already in motion — wide in the hallway, Marv lying dazed on his back on the floor among the two scattered red toy cars, Harry already stepping over him toward the stairs. No empty establishing hold.
+
+LENS LOCK SHOT 1 = 63° (32mm) wide side-on at waist height. LENS LOCK SHOT 2 = 47° (50mm) low on the stairs behind Harry, looking up. LENS LOCK SHOT 3 = 63° (32mm) at the foot of the stairs at floor height. LENS LOCK SHOT 4 = 84° (24mm) low at the foot of the stairs looking up. LENS LOCK SHOT 5 = 47° (50mm) close on Kevin's face. No focal drift mid-shot.
+
+LIGHT: warm yellow lamplight evenly filling the hallway and the landing, lighting every face from the front; flat, simple shadow shapes. No backlighting anywhere.
+
+COLOUR: ~45% warm cream, red and wood brown from the walls, carpet and floor; ~30% charcoal grey, brown and cream from the two burglars and bright white from the paint; ~25% red, khaki and golden yellow from Kevin and the toy cars, and the silver of the paint can.
+
+ATMOSPHERE: still indoor air. No fog, no haze, no snow indoors.
+
+ACTION TIMING:
+
+0.0–3.0s (SHOT 1): wide in the hallway: Marv lies dazed on his back on the floor among the two scattered red toy cars, small dizzy stars over his head; Harry, furious, steps over him and stomps up the red-carpet staircase, fists clenched, glaring up toward the top. Kevin is not in this shot. Camera tracking sideways at waist height as Harry climbs.
+
+3.0s HARD CUT
+
+3.0–6.0s (SHOT 2): low on the stairs behind and below Harry, looking up past him to the top of the stairs: the silver paint can hanging from its rope over the top step tips and swings down the staircase on its rope in a big arc; Harry looks up, eyes wide, and at 4.0s gasps, lip-synced, in a gruff panicked voice: "Uh-oh!"; at 4.8s the can swings into him and a big flat splash of white paint covers his beanie, his face and the front of his coat, dripping down. Kevin is not in this shot. Camera pushing slowly up the stairs behind Harry.
+
+6.0s HARD CUT
+
+6.0–9.0s (SHOT 3): at the foot of the stairs at floor height: Harry, dripping white paint, tumbles backwards down the last steps and lands right on top of Marv; they end up in a tangled heap on the floor with small dizzy stars circling over both of them; from 7.2s to 8.0s Marv groans, lip-synced, in a dazed, wobbly goofy voice: "Ohh, my head."; from 8.2s to 8.9s Harry grumbles through paint-covered lips, lip-synced, in an angry gruff voice: "Get off me!". Kevin is not in this shot. Camera gliding slowly around the heap at floor height.
+
+9.0s HARD CUT
+
+9.0–12.0s (SHOT 4): low from the foot of the staircase looking up: Harry's paint-covered head and Marv's curly head in the foreground turn and look up the stairs; at the very top, on the landing, Kevin stands beside the banister post with his arms crossed, the now-empty paint can swinging gently on its rope beside him; from 10.3s to 11.6s Kevin says, lip-synced, in a bright, cheeky, confident kid's voice, with a little head tilt: "Welcome home, boys!"; then his mouth closes into a smug grin. His face is evenly lit, light peach. Camera pushing slowly forward up toward the stairs at floor height.
+
+12.0s HARD CUT
+
+12.0–15.0s (SHOT 5): slow push in toward Kevin's face at the top of the stairs: a wide mischievous grin, eyes narrowing, a single drawn sparkle; his face light peach and brightly, evenly lit from the front; by 14.0s he holds perfectly still in a clean final pose, like a freeze-frame, with plain cream wall space above his head left empty for a title to be added later. No talking. Camera pushing slowly forward, settling to a held final image from 14.0s to the last frame.
+
+PHYSICS: cartoon weight with real direction — Harry's heavy stomping steps on the stairs; the paint can swinging on its taut rope in a clean arc from the banister post; the white paint splashing in one big flat shape and dripping down; Harry toppling backwards and bouncing down the last steps; Marv squashing under him; both bouncing once on the floor; the empty can swinging back and forth on its rope and slowing. Contact shadows under every body and toy car. Nothing floats, nothing slides on its own.
+
+ACTING: natural blinking; Harry furious and stomping, then wide-eyed shock, then dazed and grumpy, then defeated looking up; Marv dazed, then squashed and groaning, then confused looking up; Kevin smug and confident, a cheeky head tilt, then a wide mischievous grin. Kevin never looks into the lens until the final held pose, where he looks just past the camera.
+
+DIALOGUE — CRITICAL: spoken English, lip-synced exactly to the mouths, only these four lines and nothing else: Harry at about 4.0s: "Uh-oh!"; Marv at 7.2–8.0s: "Ohh, my head."; Harry at 8.2–8.9s: "Get off me!"; Kevin at 10.3–11.6s: "Welcome home, boys!". Only one person speaks at a time; the others' mouths stay closed. No talking in the final held image. VOICES: Harry — a low, gruff, gravelly grown man's voice, panicked then grumpy. Marv — a goofy, higher-pitched grown man's voice, dazed and groaning. Kevin — a bright, cheeky eight-year-old boy's voice, smug and confident. Natural, expressive cartoon acting in the voices.
+
+AUDIO: generate synchronized sound for the picture: the dialogue above, plus sound effects that match the action exactly — Harry's heavy angry stomping steps up the wooden stairs, the rope creaking taut and the paint can whooshing down in its swing, a big wet cartoon SPLAT of paint, paint dripping, Harry tumbling back down the stairs with bumpy thuds, a big comic CRASH as he lands on Marv, little cartoon dizzy tweets over the heap, the empty paint can creaking as it swings back and forth on its rope, and a bright sparkle chime on Kevin's grin at 13.5s; a quiet indoor room tone. NO music, NO score, NO singing, NO humming, NO extra voices, NO narrator — only the dialogue and these sound effects.
+
+LOCKS: the sequence runs in order — Marv dazed on the floor among two toy cars, Harry steps over him and stomps up the stairs, the paint can tips and swings down on its rope and splashes white paint over Harry's beanie, face and coat, Harry tumbles back down onto Marv into a heap with dizzy stars, Marv groans and Harry grumbles, both look up, Kevin at the top beside the empty swinging can with arms crossed says something cheeky, push in to his held grin. Exactly one Kevin, one Harry and one Marv, identical to @image1, @image2 and @image3; never swapped, never duplicated. Kevin only at the top of the stairs and absent from shots 1, 2 and 3. Kevin's face always light peach and evenly front-lit. Never more than two toy cars; one paint can only. The hallway identical to @image4; front door closed. Nothing from @image6 except its drawing style. Mouths move only for the four DIALOGUE lines. The final held image has clean empty wall space above Kevin and no text. The cartoon look holds as locked in THE LOOK — no 3D shading, no face drift, no extra fingers, no melting details, no frozen posing, no frame interpolation, no dropped frames.

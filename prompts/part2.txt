@@ -1,0 +1,95 @@
+5 shots. Total 15 seconds — shot 1 runs 0.0–2.5s, shot 2 runs 2.5–5.0s, shot 3 runs 5.0–8.0s, shot 4 runs 8.0–10.0s, shot 5 runs 10.0–15.0s. Hard cuts between them, no transitions, no dissolves. All shots real-time, no slow motion, no speed ramping anywhere.
+
+CONTINUITY: this clip follows directly after a clip that ended outdoors at dusk with the two burglars walking up the snowy front path of THIS house — Kevin's house — leaving footprints across its front lawn, their green sedan parked at the kerb right in front of it. This clip begins inside Kevin's house a moment later, and it ends with Kevin hidden at the top of the stairs, peeking down at the closed red front door below.
+
+Style: a 1970s–80s Japanese TV cartoon exactly matching the drawing style of @image8 — wobbly hand-inked black outlines, flat cel colours with at most one flat shadow tone, round rosy cheek circles, simple faces with small eyes, and hand-painted watercolour and gouache backgrounds with dry-brush texture in the wallpaper, the wood floor and the carpet; a faint film grain. Cartoon timing: snappy anticipation, squash and stretch, exaggerated poses. NOT 3D, NOT CGI, NOT modern clean anime, NOT photoreal.
+
+Operating style: a sneaky cartoon set-up — over the boy's shoulder looking down through the window at the burglars coming up HIS path, close on his face as the idea lands, into his bedroom as he grabs his supplies, low on the floor as he lays the toy cars, and up at the top of the stairs as he hangs the paint can and hides.
+
+BACKGROUNDS — CRITICAL: every shot has a full, detailed painted background taken from the house references — never a plain empty wall of colour, never a blank backdrop. The living room always shows the Christmas tree with red baubles and a gold star, the red-curtained window, the white fireplace with three red stockings and wrapped presents (@image2). Kevin's bedroom always shows the slanted attic ceiling, the patchwork quilt bed, the bedside lamp, the bookshelves, the toy aeroplane hanging from the ceiling and the window (@image3). The front hallway always shows the cream walls with framed pictures, the red-carpet staircase with white railings and a dark wooden handrail, the polished wooden floor, the side table with its lamp and plant, the archway, and the RED main front door with a brass knob (@image4); a green Christmas garland with red bows runs along the staircase handrail. The rooms and their layout stay exactly the same from shot to shot.
+
+THE VIEW FROM THE WINDOW — CRITICAL: Kevin is peeking out of the front window of HIS OWN house, so the burglars must be coming TOWARD this house — toward the window and the camera — NEVER away from it. Through the glass, right outside and close: this house's own small snowy front yard and its own shovelled front path, which runs from the pavement straight up to this house, ending just below the window. Harry (@image6 — short and round, charcoal coat, brown scarf, black beanie, red bulb nose) and Marv (@image7 — tall and thin, brown shearling-collar coat, curly brown hair, long nose) are ON THIS PATH, drawn exactly as in their reference images,, only a few metres from the window, FACING THE CAMERA — we see their FRONTS and FACES, not their backs — walking straight toward the window and growing bigger with each step. Behind THEM, at the far end of the path, the green sedan is parked at the kerb, and their two trails of footprints run from the car up to them. Across the street, far behind the car, small decorated houses. There is NO house in front of the burglars — they are walking toward the viewer's house.
+
+Texture: flat cel paint with visible ink lines, watercolour washes and dry-brush strokes in the backgrounds, light grain; no gradients, no 3D shading, no glossy reflections on the floor.
+
+Technical: 24fps cartoon animation, smooth and snappy, painted backgrounds stable frame to frame. No flicker, no warping, no morphing, no line boil on his face, no frame interpolation artefacts.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind anywhere in frame at any point. No captions, no subtitles, no titles, no credits, no watermarks, no logos, no timecode, no UI overlays. No lettering on the toy cars or the paint can, no writing on picture frames or books, nothing written anywhere in the world.
+
+STYLE REFERENCE ONLY — CRITICAL: @image8 is used ONLY for its drawing style. The girl, her motorbike, the green car, the desert, the highway and every object in @image8 NEVER appear in this video.
+
+THE LOOK — CRITICAL: every shot, including the close shots, keeps the hand-drawn TV-cartoon look: wobbly ink outlines, flat colours, rosy cheek circles, watercolour backgrounds. Kevin's skin is always the same light peach as in @image1, evenly lit from the front, never darkened, never shadowed. KEVIN'S EYES — CRITICAL: in every shot, including when he hides and peeks, he has exactly TWO simple small round black dot eyes, both open, the same size, level with each other, exactly as in @image1 — never one eye closed, never half an eye, never a star or sparkle, never a squint drawn as a line. Exaggeration is drawn in the same style — a flat round dust puff, a few drawn speed lines. No sparkles, stars or shines in or on his eyes. No shot turns 3D, realistic or glossy.
+
+THE CAST — CRITICAL: exactly one person is seen inside this clip: Kevin (@image1), appearing ONCE per shot, never duplicated. The two burglars, Harry (@image6) and Marv (@image7), are seen ONLY in shot 1, ONLY outside through the window, drawn exactly like their reference images — never redesigned, never inside the house. No other people, no animals.
+
+THE SUPPLIES AND THE TRAPS — CRITICAL: everything comes from Kevin's bedroom, and there are exactly these items from @image5, nothing else:
+- TWO small red toy cars.
+- ONE coil of thick tan rope.
+- ONE silver paint can full of white paint, with a wire handle and white drips down its side.
+Kevin carries all of them from his bedroom: he puts ONE toy car into EACH of his two front trouser pockets — one in the left pocket, one in the right — and carries the rope and the paint can in his arms. At the red front door he takes the two cars out of his trouser pockets and sets the TWO toy cars on the polished hallway floor just inside the front door. He ties one end of the rope tightly around the top banister post of the staircase and the other end to the paint can's handle, and lets the paint can HANG in mid-air from the rope over the top of the stairs, dangling and swaying gently, ready to swing down. No other traps, no other objects. Once set, the two toy cars stay exactly where he puts them and the paint can keeps hanging from its rope.
+
+THE LANDING DOOR — CRITICAL: on the landing at the top of the stairs, behind and beside Kevin, there is ONE plain BROWN wooden bedroom door. It is LOCKED and stays completely SHUT for the whole clip — it never opens, never moves, its knob never turns. The only red door in the house is the main front door at the bottom of the stairs.
+
+THE HIDING PLACE — CRITICAL: at the top of the stairs Kevin hides around the corner of the landing wall, behind the white railings, so that anyone coming in through the front door below CANNOT see him. Half of his face peeks around the corner — a tuft of golden hair, BOTH of his simple round dot eyes open and clearly visible, one rosy cheek and his fingertips — as he watches the front door below with a sneaky grin.
+
+THE CAMERA — CRITICAL: each shot is one continuous move written in ACTION TIMING; the camera keeps moving, never locked off, never a plain zoom. It never pulls back to reveal; every move travels forward, alongside, or around Kevin at a constant distance.
+
+ASSETS:
+
+@image1 = Kevin. A small boy of about eight: spiky messy golden-yellow hair, a round face with light peach skin, small dot eyes, big round red cheek circles, a small mouth; a red crew-neck sweater with a ribbed hem and a white shirt collar showing at the neck, khaki trousers rolled at the ankles, white sneakers with red details. No backpack, no hat, no coat. THIS SCENE: sees the burglars coming up his own path, gets a mischievous idea, fetches two toy cars, a rope and a paint can from his bedroom, sets the two cars by the front door, hangs the paint can from the top banister, and hides out of sight, peeking. 100% match to @image1.
+
+@image2 = the living room. A cosy room with green walls, a tall decorated Christmas tree with red baubles and a gold star, a window with red curtains, a white fireplace with a fire and three red stockings, red armchairs and wrapped presents. 100% match to @image2.
+
+@image3 = Kevin's bedroom. An attic bedroom with a slanted wooden ceiling, a bed with a red, blue and cream patchwork quilt, a bedside lamp, bookshelves, storage boxes, a toy aeroplane hanging from the ceiling and a small window. 100% match to @image3.
+
+@image4 = the front hallway. Cream walls with framed pictures, a staircase with a red carpet runner and white railings with a dark wooden handrail, a polished wooden floor, a small side table with a lamp and a plant, an archway to the back of the house, and the RED main front door with a brass knob. 100% match to @image4 except that the front door is always painted red.
+
+@image5 = the supplies. Small shiny red toy cars with black wheels; a silver paint can with a wire handle, full of white paint with white drips down its side; a coil of thick tan rope. 100% match to @image5.
+
+@image6 = Harry, seen ONLY outside through the window in shot 1. A short, fat, round burglar: a black knit beanie pulled low, tufts of black hair at the sides, thick angry eyebrows, a big round red bulb nose; a long dark charcoal-grey overcoat, a brown knitted scarf, dark gloves, grey trousers, dark boots. 100% match to @image6 — exactly the same character design as @image6, never redesigned.
+
+@image7 = Marv, seen ONLY outside through the window in shot 1. A tall, thin, lanky burglar: messy curly BROWN hair, a long pointed nose, rosy cheeks, a goofy grin; a brown coat with a thick cream shearling collar and patch pockets, a dark green sweater, grey trousers with knee patches, dark boots. 100% match to @image7 — exactly the same character design as @image7, never redesigned.
+
+GEOMETRY MAP: the living room window faces the front lawn. Kevin's bedroom is upstairs. In the front hallway the RED main front door is on the left, the staircase rises on the right from the bottom up to a landing at the top, and the polished floor runs between them. From the top of the stairs you look straight down at the front door. The two toy cars lie on the floor one step inside the front door; the paint can hangs on its rope from the top banister post over the top steps; Kevin hides around the corner of the landing wall at the top.
+
+FIRST FRAME: open already in motion — inside the living room, over Kevin's shoulder at the window with the curtain held aside in his hand, looking down at this house's own snowy front lawn and path at dusk with the two small burglars coming up it. No empty establishing hold.
+
+LENS LOCK SHOT 1 = 47° (50mm) over his shoulder at head height, looking down through the window. LENS LOCK SHOT 2 = 47° (50mm) close at his face height. LENS LOCK SHOT 3 = 63° (32mm) in the bedroom at his chest height. LENS LOCK SHOT 4 = 84° (24mm) low on the floor. LENS LOCK SHOT 5 = 63° (32mm) at the top of the stairs at his chest height. No focal drift mid-shot.
+
+LIGHT: warm yellow lamplight and firelight inside the house, evenly lighting Kevin's face from the front; cool blue dusk light through the windows; flat, simple shadow shapes.
+
+COLOUR: ~45% warm cream, red and wood brown from the walls, carpet and floor; ~30% green, gold and the patchwork reds and blues from the living room, the tree and the bedroom; ~25% red, khaki and golden yellow from Kevin, plus the cool blue of the windows and the silver of the paint can.
+
+ATMOSPHERE: cosy, still indoor air; a few snowflakes visible outside the windows only. No fog, no haze.
+
+ACTION TIMING:
+
+0.0–2.5s (SHOT 1): over Kevin's shoulder at the front window of his own house, the curtain held aside, the Christmas tree glowing at the edge of frame: just outside the glass, on this house's own snowy front path, Harry and Marv walk straight TOWARD the window and the camera, FACING us, getting bigger with every step — Harry short and round on the left, Marv tall and thin on the right; behind them, at the far end of the path, the green sedan parked at the kerb and their footprints across the snow; Kevin leans closer to the glass. Camera pushing slowly forward over his shoulder toward the window.
+
+2.5s HARD CUT
+
+2.5–5.0s (SHOT 2): close on Kevin's face beside the window, evenly lit: his two dot eyes pop wide open in surprise; from 3.2s to 4.3s Kevin says, lip-synced, in a surprised, indignant kid's voice: "Burglars?! At my house?!"; then his eyebrows lower slyly and a slow mischievous grin spreads across his face, both dot eyes open. Camera gliding around him at face height from his side to his front three-quarter.
+
+5.0s HARD CUT
+
+5.0–8.0s (SHOT 3): in Kevin's attic bedroom: Kevin grabs two small red toy cars from the shelf and pushes ONE into EACH of his two front trouser pockets — left pocket, right pocket — then drags the coil of tan rope and the silver paint can full of white paint out from under the patchwork bed and hugs them to his chest; from 6.5s to 7.4s Kevin whispers, lip-synced, in a sly, gleeful kid's whisper: "Let's play.", a sly grin. Camera gliding around him at chest height.
+
+8.0s HARD CUT
+
+8.0–10.0s (SHOT 4): low on the polished hallway floor just inside the closed RED main front door with its brass knob: Kevin pulls the two red toy cars out of his two trouser pockets, one from each pocket, and sets them down on the floor side by side right where someone stepping in would put their foot. Camera gliding along the floor at toy-car height toward his hands, the red front door filling the background.
+
+10.0s HARD CUT
+
+10.0–15.0s (SHOT 5): at the top of the red-carpet staircase, the plain BROWN landing door shut behind him: Kevin knots one end of the tan rope tightly around the top banister post and ties the other end to the paint can's handle, then lowers the paint can over the top of the stairs so it HANGS in mid-air from the rope, gently swaying; at 12.5s he scurries behind the top banister post and the corner of the landing wall and hides out of sight of the front door below; he leans his whole head out sideways around the post to peek down the stairs, so his whole face is visible in three-quarter view with BOTH round dot eyes wide open and a sneaky grin, watching the closed RED front door far below at the bottom of the stairs. Nothing opens. The brown landing door behind him stays shut and locked. Camera gliding around him at chest height, then forward past the hanging paint can to look down the stairs toward the closed red front door below, still moving at the last frame.
+
+HANDS AND PROPS: Kevin has two hands with five fingers each. Exactly two red toy cars, one rope and one paint can — nothing else is added anywhere. The two toy cars stay by the door; the paint can keeps hanging from the rope tied to the top banister post.
+
+PHYSICS: cartoon weight with real direction — his sneakers skidding a little on the polished floor; his hair bouncing as he moves; the heavy paint can making him lean and stagger as he carries it; the rope pulled tight around the banister post; the hanging paint can swaying gently on its rope and settling; the toy cars clicking down and staying put; the curtain swinging back as he lets go. Contact shadows under his feet and the toy cars. Nothing floats, nothing slides on its own.
+
+ACTING: natural blinking; curious, then surprised wide eyes, then a sly, mischievous grin; busy, gleeful hurry in the bedroom; focused tongue-out concentration while tying the rope; sneaky, gleeful peeking from his hiding place. He never looks into the lens.
+
+DIALOGUE — CRITICAL: spoken English, lip-synced exactly to Kevin's mouth, only these two lines and nothing else: Kevin at 3.2–4.3s: "Burglars?! At my house?!"; Kevin at 6.5–7.4s (whispered): "Let's play." Outside these lines his mouth is closed or holding a grin. The burglars outside the window never speak. VOICE: Kevin — a bright, cheeky eight-year-old boy's voice, natural and expressive: shocked and indignant on the first line, a sneaky gleeful whisper on the second.
+
+AUDIO: generate synchronized sound for the picture: the two dialogue lines above, plus sound effects that match the action exactly — the soft swish of the curtain at the window, muffled winter wind outside the glass, Kevin's quick light footsteps hurrying through the house and up the stairs, rummaging and a box scraping as he pulls the rope and the paint can from under the bed, the toy cars clinking into his trouser pockets, two small clicks as the toy cars are set on the wooden floor, the rope creaking as he knots it around the banister, the paint can's wire handle clinking and the can creaking gently as it sways on the rope, and soft sneaky tiptoe steps as he hides; a quiet cosy indoor room tone with a faint crackle from the fireplace. NO music, NO score, NO singing, NO humming, NO extra voices, NO narrator — only the dialogue and these sound effects.
+
+LOCKS: the sequence runs in order — Kevin sees the burglars coming up HIS OWN front path, gets the idea, fetches two toy cars (one in each trouser pocket), the rope and the paint can from his bedroom, puts a toy car in each trouser pocket, sets the two toy cars just inside the red front door, ties the rope to the top banister and hangs the paint can from it over the stairs, then hides around the corner of the landing, peeking,, watching the closed red front door below. Exactly one Kevin in every shot, identical to @image1: spiky golden hair, light peach skin, rosy cheeks, red sweater with a white collar, khaki trousers, white sneakers; never duplicated. The burglars only in shot 1, only outside on this house's own path, never inside. The RED front door at the bottom of the stairs stays closed the whole clip; no door opens anywhere. The BROWN landing door behind Kevin stays shut and locked. Kevin always has two open round dot eyes. The burglars always walk TOWARD the house and the camera. The rooms identical to @image2, @image3 and @image4. Only two toy cars, one rope and one paint can from @image5. Nothing from @image8 except its drawing style. Kevin's mouth moves only for the two DIALOGUE lines. The cartoon look holds as locked in THE LOOK — no 3D shading, no face drift, no extra fingers, no melting details, no frozen posing, no frame interpolation, no dropped frames.
