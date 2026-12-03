@@ -102,8 +102,6 @@ flowchart LR
 | 0:53 | Harry | *Get off me!* |
 | 0:55 | Kevin | *Welcome home, boys!* |
 
-The English master is ready to be dubbed into other languages in Sarvam Studio.
-
 ## Model and cost
 
 Generated on [GMI Cloud](https://gmicloud.ai) with `seedance-2-5-260628` — 720p, 15 s per part, audio on,
